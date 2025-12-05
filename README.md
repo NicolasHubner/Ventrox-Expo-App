@@ -1,4 +1,4 @@
-# Wage Expo
+# Vetrox Expo App
 
 A modern React Native betting application built with Expo, featuring file-based routing, state management, and a comprehensive UI system.
 
